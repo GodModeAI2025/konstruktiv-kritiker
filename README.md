@@ -133,7 +133,7 @@ Dieser Skill ist die deutsche Adaption und Erweiterung eines englischsprachigen 
 
 ## Lizenz
 
-MIT-Lizenz – freie Nutzung, Anpassung, Weitergabe.
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Skill gilt die [MIT-Lizenz](LICENSE).
 
 ---
 
